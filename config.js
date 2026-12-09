@@ -12,8 +12,8 @@ window.GLAMPING_CONFIG = {
     phoneHref: 'tel:+78124091824',
     checkInTime: '15:00',
     checkOutTime: '12:00',
-    developerTelegram: '@volchw',
-    developerTelegramUrl: 'https://t.me/volchw',
+    developerTelegram: '@an_stelmakh',
+    developerTelegramUrl: 'https://t.me/an_stelmakh',
     developerGithubUrl: 'https://github.com/Pharmacis1/tihiy-mys'
   },
 
